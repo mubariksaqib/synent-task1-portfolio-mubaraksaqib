@@ -115,3 +115,17 @@ body {
     background: var(--green);
     color: #041108;
 }
+/* HERO */
+
+.hero {
+    min-height: 790px;
+    padding: 150px 8% 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    scroll-margin-top: 80px;
+}
+
+/* ... (Yahan aapki file ka baaki saara code aayega yani Hero se lekar Aakhri line tak) ... */
